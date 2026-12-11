@@ -39,7 +39,7 @@ def fa(s):
 def center_text(draw, y, value, fnt, fill, max_width=940, spacing=12):
     shaped = fa(value)
     box = draw.textbbox((0, 0), shaped, font=fnt)
-    draw.text(((W - (box[2] - box[0])) / 2, y), shaped, font=fnt, fill=fill, direction="rtl", language="fa", spacing=spacing)
+    draw.text(((W - (box[2] - box[0])) / 2, y), shaped, font=fnt, fill=fill, spacing=spacing)
 
 def rounded(draw, box, radius=30, fill=WHITE, outline=LINE, width=3):
     draw.rounded_rectangle(box, radius=radius, fill=fill, outline=outline, width=width)
@@ -132,7 +132,7 @@ def render_category(path, title, subtitle, items, cache):
                 label = label[:29] + "…"
             shaped = fa(label)
             bb = d.textbbox((0,0), shaped, font=font(28, True))
-            d.text((x+(card_w-(bb[2]-bb[0]))/2, y+card_h-82), shaped, font=font(28, True), fill=DARK, direction="rtl", language="fa")
+            d.text((x+(card_w-(bb[2]-bb[0]))/2, y+card_h-82), shaped, font=font(28, True), fill=DARK)
     add_brand_footer(d)
     im.save(path, quality=95)
 
