@@ -1,0 +1,38 @@
+name: Build VestaShop Opening Reel
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout media library
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install rendering tools and Persian font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          python -m pip install --upgrade pip
+          pip install Pillow requests arabic-reshaper python-bidi
+
+      - name: Build 25-second silent reel
+        run: python scripts/build_vestashop_reel.py
+
+      - name: Upload finished video
+        uses: actions/upload-artifact@v4
+        with:
+          name: vestashop-opening-reel-25s
+          path: dist/VestaShop-Opening-Reel-25s.mp4
+          if-no-files-found: error
+          retention-days: 30
