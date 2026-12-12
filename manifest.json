@@ -1,5 +1,14 @@
 [
   {
+    "id": 1530,
+    "name": "کش مو پشمالو فانتزی عروسکی",
+    "category": "اکسسوری",
+    "slug": "accessories",
+    "product_url": "https://myvestashop.ir/product/%DA%A9%D8%B4-%D9%85%D9%88-%D9%BE%D8%B4%D9%85%D8%A7%D9%84%D9%88-%D9%81%D8%A7%D9%86%D8%AA%D8%B2%DB%8C-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075434_shrinkora.webp",
+    "local_image": "assets/products/1530-کش-مو-پشمالو-فانتزی-عروسکی.webp"
+  },
+  {
     "id": 1057,
     "name": "گیره فانتزی ریز",
     "category": "اکسسوری",
@@ -97,6 +106,276 @@
     "product_url": "https://myvestashop.ir/product/%DA%86%D9%87%D9%84%DA%AF%DB%8C%D8%B3/",
     "image_url": "https://myvestashop.ir/wp-content/uploads/2026/11/chahalgis.jpg",
     "local_image": "assets/products/627-چهل-گیس.jpg"
+  },
+  {
+    "id": 1522,
+    "name": "جوراب مجلسی زنانه با تور طرح‌دار",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%A8%D8%A7-%D8%AA%D9%88%D8%B1-%D8%B7%D8%B1%D8%AD-%D8%AF%D8%A7%D8%B1/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075501_shrinkora.webp",
+    "local_image": "assets/products/1522-جوراب-مجلسی-زنانه-با-تور-طرح-دار.webp"
+  },
+  {
+    "id": 1520,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-9/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075508_shrinkora.webp",
+    "local_image": "assets/products/1520-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.webp"
+  },
+  {
+    "id": 1518,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-8/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_۲۰۲۶۱۲۱۲_۱۲۲۲۲۱.jpg",
+    "local_image": "assets/products/1518-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1516,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-7/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_۲۰۲۶۱۲۱۲_۱۲۲۲۴۵.jpg",
+    "local_image": "assets/products/1516-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1514,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-6/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114129_121.jpg",
+    "local_image": "assets/products/1514-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1512,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-5/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114219_675.jpg",
+    "local_image": "assets/products/1512-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1510,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-4/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114310_659.jpg",
+    "local_image": "assets/products/1510-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1508,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-3/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114359_152.jpg",
+    "local_image": "assets/products/1508-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1506,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-2/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114421_474.jpg",
+    "local_image": "assets/products/1506-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1503,
+    "name": "جوراب زنانه مجلسی وارداتی کف ریون",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114613_516.jpg",
+    "local_image": "assets/products/1503-جوراب-زنانه-مجلسی-وارداتی-کف-ریون.jpg"
+  },
+  {
+    "id": 1501,
+    "name": "جوراب زنانه مجلسی زنانه کف ریون راه راه",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%DA%A9%D9%81-%D8%B1%DB%8C%D9%88%D9%86-%D8%B1%D8%A7%D9%87-%D8%B1%D8%A7%D9%87/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075519_shrinkora.webp",
+    "local_image": "assets/products/1501-جوراب-زنانه-مجلسی-زنانه-کف-ریون-راه-راه.webp"
+  },
+  {
+    "id": 1499,
+    "name": "جوراب زنانه کالج زنانه طرح قلب",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%DA%A9%D8%A7%D9%84%D8%AC-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D9%82%D9%84%D8%A8/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075522_shrinkora.webp",
+    "local_image": "assets/products/1499-جوراب-زنانه-کالج-زنانه-طرح-قلب.webp"
+  },
+  {
+    "id": 1494,
+    "name": "جوراب زنانه مجلسی طرح‌دار",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%AF%D8%A7%D8%B1/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075526_shrinkora.webp",
+    "local_image": "assets/products/1494-جوراب-زنانه-مجلسی-طرح-دار.webp"
+  },
+  {
+    "id": 1488,
+    "name": "جوراب زنانه مجلسی ریون پاپیون رنگی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%B1%DB%8C%D9%88%D9%86-%D9%BE%D8%A7%D9%BE%DB%8C%D9%88%D9%86-%D8%B1%D9%86%DA%AF%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075525_shrinkora.webp",
+    "local_image": "assets/products/1488-جوراب-زنانه-مجلسی-ریون-پاپیون-رنگی.webp"
+  },
+  {
+    "id": 1483,
+    "name": "جوراب نیم‌ساق زنانه طرح قلب",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D9%82%D9%84%D8%A8/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075424_shrinkora.webp",
+    "local_image": "assets/products/1483-جوراب-نیم-ساق-زنانه-طرح-قلب.webp"
+  },
+  {
+    "id": 1475,
+    "name": "جوراب اسپرت  کش انگلیسی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%DA%A9%D8%B4-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075423_shrinkora.webp",
+    "local_image": "assets/products/1475-جوراب-اسپرت-کش-انگلیسی.webp"
+  },
+  {
+    "id": 1463,
+    "name": "جوراب کف چرم زنانه مجلسی توری طرح پروانه",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%DA%A9%D9%81-%DA%86%D8%B1%D9%85-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%AA%D9%88%D8%B1%DB%8C-%D8%B7%D8%B1%D8%AD-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114746_710.jpg",
+    "local_image": "assets/products/1463-جوراب-کف-چرم-زنانه-مجلسی-توری-طرح-پروانه.jpg"
+  },
+  {
+    "id": 1456,
+    "name": "جوراب کف چرم زنانه مجلسی توری طرح گل",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%DA%A9%D9%81-%DA%86%D8%B1%D9%85-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AC%D9%84%D8%B3%DB%8C-%D8%AA%D9%88%D8%B1%DB%8C-%D8%B7%D8%B1%D8%AD-%DA%AF%D9%84/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114741_031.jpg",
+    "local_image": "assets/products/1456-جوراب-کف-چرم-زنانه-مجلسی-توری-طرح-گل.jpg"
+  },
+  {
+    "id": 1451,
+    "name": "جوراب کف چرم زنانه مدل گره‌ای",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%DA%A9%D9%81-%DA%86%D8%B1%D9%85-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AF%D9%84-%DA%AF%D8%B1%D9%87-%D8%A7%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_114824_250.jpg",
+    "local_image": "assets/products/1451-جوراب-کف-چرم-زنانه-مدل-گره-ای.jpg"
+  },
+  {
+    "id": 1444,
+    "name": "جوراب مچی زنانه طرح گل رنگی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%85%DA%86%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%DA%AF%D9%84-%D8%B1%D9%86%DA%AF%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075425_shrinkora-1.webp",
+    "local_image": "assets/products/1444-جوراب-مچی-زنانه-طرح-گل-رنگی.webp"
+  },
+  {
+    "id": 1436,
+    "name": "جوراب مچی زنانه طرح خرس",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%85%DA%86%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D8%AE%D8%B1%D8%B3/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000074439_shrinkora.webp",
+    "local_image": "assets/products/1436-جوراب-مچی-زنانه-طرح-خرس.webp"
+  },
+  {
+    "id": 1427,
+    "name": "جوراب بچگانه طرح کبریتی 1تا3سال",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%DA%A9%D8%A8%D8%B1%DB%8C%D8%AA%DB%8C-1%D8%AA%D8%A73%D8%B3%D8%A7%D9%84/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_804.jpg",
+    "local_image": "assets/products/1427-جوراب-بچگانه-طرح-کبریتی-1تا3سال.jpg"
+  },
+  {
+    "id": 1425,
+    "name": "جوراب نیم‌ساق زنانه طرح گل ریز",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%DA%AF%D9%84-%D8%B1%DB%8C%D8%B2/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015023_082.jpg",
+    "local_image": "assets/products/1425-جوراب-نیم-ساق-زنانه-طرح-گل-ریز.jpg"
+  },
+  {
+    "id": 1422,
+    "name": "جوراب نیم‌ساق زنانه طرح گلدوزی گل قرمز",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%DA%AF%D9%84%D8%AF%D9%88%D8%B2%DB%8C-%DA%AF%D9%84-%D9%82%D8%B1%D9%85%D8%B2/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_670.jpg",
+    "local_image": "assets/products/1422-جوراب-نیم-ساق-زنانه-طرح-گلدوزی-گل-قرمز.jpg"
+  },
+  {
+    "id": 1420,
+    "name": "جوراب بچگانه طرح اسپرت ۴ تا ۷ سال",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-4-%D8%AA%D8%A7-7-%D8%B3%D8%A7%D9%84/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_730.jpg",
+    "local_image": "assets/products/1420-جوراب-بچگانه-طرح-اسپرت-۴-تا-۷-سال.jpg"
+  },
+  {
+    "id": 1414,
+    "name": "جوراب بچگانه طرح خرس و پنجه1تا3سال",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D8%AE%D8%B1%D8%B3-%D9%88-%D9%BE%D9%86%D8%AC%D9%871%D8%AA%D8%A73%D8%B3%D8%A7%D9%84/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015023_147.jpg",
+    "local_image": "assets/products/1414-جوراب-بچگانه-طرح-خرس-و-پنجه1تا3سال.jpg"
+  },
+  {
+    "id": 1402,
+    "name": "جوراب نیم‌ساق اسپرت طرح نایک",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D8%B7%D8%B1%D8%AD-%D9%86%D8%A7%DB%8C%DA%A9/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_399.jpg",
+    "local_image": "assets/products/1402-جوراب-نیم-ساق-اسپرت-طرح-نایک.jpg"
+  },
+  {
+    "id": 1387,
+    "name": "جوراب نیم‌ساق بچگانه طرح سنجاب",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%D8%B7%D8%B1%D8%AD-%D8%B3%D9%86%D8%AC%D8%A7%D8%A8/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_787-1.jpg",
+    "local_image": "assets/products/1387-جوراب-نیم-ساق-بچگانه-طرح-سنجاب.jpg"
+  },
+  {
+    "id": 1379,
+    "name": "جوراب زیرقوزکی مشکی ساده",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B2%DB%8C%D8%B1%D9%82%D9%88%D8%B2%DA%A9%DB%8C-%D9%85%D8%B4%DA%A9%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_218.jpg",
+    "local_image": "assets/products/1379-جوراب-زیرقوزکی-مشکی-ساده.jpg"
+  },
+  {
+    "id": 1375,
+    "name": "جوراب نیم‌ساق اسپرت مشکی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D9%85%D8%B4%DA%A9%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261211_015022_479.jpg",
+    "local_image": "assets/products/1375-جوراب-نیم-ساق-اسپرت-مشکی.jpg"
   },
   {
     "id": 1343,
@@ -601,6 +880,33 @@
     "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%DA%A9%D9%81%DA%A9%D8%B4-4-%D8%AA%D8%A7-10-%D8%B3%D8%A7%D9%84/",
     "image_url": "https://myvestashop.ir/wp-content/uploads/2026/11/kids-sport-socks.jpg",
     "local_image": "assets/products/629-جوراب-اسپرت-بچگانه-کف-کش-۴-تا-۱۰-سال.jpg"
+  },
+  {
+    "id": 1551,
+    "name": "دی‌دی کرم سفیدکننده فوری و آبرسان صورت و بدن ووکس",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D8%AF%DB%8C-%D8%AF%DB%8C-%DA%A9%D8%B1%D9%85-%D8%B3%D9%81%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%D9%88-%D8%A2%D8%A8%D8%B1%D8%B3%D8%A7%D9%86-%D8%B5%D9%88%D8%B1%D8%AA-%D9%88-%D8%A8%D8%AF%D9%86-%D9%88%D9%88%DA%A9%D8%B3/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000075477_shrinkora.webp",
+    "local_image": "assets/products/1551-دی-دی-کرم-سفیدکننده-فوری-و-آبرسان-صورت-و-بدن-ووکس.webp"
+  },
+  {
+    "id": 1549,
+    "name": "بیوتی بلندر تخم‌مرغی",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D8%A8%DB%8C%D9%88%D8%AA%DB%8C-%D8%A8%D9%84%D9%86%D8%AF%D8%B1-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_124255_038.jpg",
+    "local_image": "assets/products/1549-بیوتی-بلندر-تخم-مرغی.jpg"
+  },
+  {
+    "id": 1546,
+    "name": "پد آرایشی اسفنجی طرح خرگوشی",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D9%BE%D8%AF-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A7%D8%B3%D9%81%D9%86%D8%AC%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%AE%D8%B1%DA%AF%D9%88%D8%B4%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261212_124254_808.jpg",
+    "local_image": "assets/products/1546-پد-آرایشی-اسفنجی-طرح-خرگوشی.jpg"
   },
   {
     "id": 1078,
