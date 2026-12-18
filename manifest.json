@@ -108,6 +108,24 @@
     "local_image": "assets/products/627-چهل-گیس.jpg"
   },
   {
+    "id": 1677,
+    "name": "جوراب ساق‌بلند اسپرت نایک",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B3%D8%A7%D9%82-%D8%A8%D9%84%D9%86%D8%AF-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D9%86%D8%A7%DB%8C%DA%A9/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/IMG_20261217_215147_411.jpg",
+    "local_image": "assets/products/1677-جوراب-ساق-بلند-اسپرت-نایک.jpg"
+  },
+  {
+    "id": 1674,
+    "name": "جوراب ساق‌دار حوله‌ای مشکی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B3%D8%A7%D9%82-%D8%AF%D8%A7%D8%B1-%D8%AD%D9%88%D9%84%D9%87-%D8%A7%DB%8C-%D9%85%D8%B4%DA%A9%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000077300_shrinkora.webp",
+    "local_image": "assets/products/1674-جوراب-ساق-دار-حوله-ای-مشکی.webp"
+  },
+  {
     "id": 1664,
     "name": "جوراب زنانه ودخترانه مچ انگلیسی سرمه ای Wبوکله",
     "category": "جوراب",
@@ -916,6 +934,24 @@
     "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D8%A8%DA%86%DA%AF%D8%A7%D9%86%D9%87-%DA%A9%D9%81%DA%A9%D8%B4-4-%D8%AA%D8%A7-10-%D8%B3%D8%A7%D9%84/",
     "image_url": "https://myvestashop.ir/wp-content/uploads/2026/11/kids-sport-socks.jpg",
     "local_image": "assets/products/629-جوراب-اسپرت-بچگانه-کف-کش-۴-تا-۱۰-سال.jpg"
+  },
+  {
+    "id": 1696,
+    "name": "رژ مدادی مخملی VDAYاز شماره 213تا224",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D8%B1%DA%98-%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%85%D8%AE%D9%85%D9%84%DB%8C-vday%D8%A7%D8%B2-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-213%D8%AA%D8%A7224/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000077425_shrinkora.webp",
+    "local_image": "assets/products/1696-رژ-مدادی-مخملی-VDAYاز-شماره-213تا224.webp"
+  },
+  {
+    "id": 1679,
+    "name": "رژ مدادی مخملی VDAYشماره201تا212",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D8%B1%DA%98-%D9%85%D8%AF%D8%A7%D8%AF%DB%8C-%D9%85%D8%AE%D9%85%D9%84%DB%8C-vday/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000076580_shrinkora.webp",
+    "local_image": "assets/products/1679-رژ-مدادی-مخملی-VDAYشماره201تا212.webp"
   },
   {
     "id": 1628,
