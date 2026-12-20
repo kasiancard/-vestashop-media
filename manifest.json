@@ -1,5 +1,32 @@
 [
   {
+    "id": 1771,
+    "name": "گیره موی گل‌ های رنگی پارچه‌ای",
+    "category": "اکسسوری",
+    "slug": "accessories",
+    "product_url": "https://myvestashop.ir/product/%DA%AF%DB%8C%D8%B1%D9%87-%D9%85%D9%88%DB%8C-%DA%AF%D9%84-%D9%87%D8%A7%DB%8C-%D8%B1%D9%86%DA%AF%DB%8C-%D9%BE%D8%A7%D8%B1%DA%86%D9%87-%D8%A7%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078075_shrinkora.webp",
+    "local_image": "assets/products/1771-گیره-موی-گل-های-رنگی-پارچه-ای.webp"
+  },
+  {
+    "id": 1769,
+    "name": "گیره موی گل‌ رز قرمزپارچه‌ای",
+    "category": "اکسسوری",
+    "slug": "accessories",
+    "product_url": "https://myvestashop.ir/product/%DA%AF%DB%8C%D8%B1%D9%87-%D9%85%D9%88%DB%8C-%DA%AF%D9%84-%D8%B1%D8%B2-%D9%82%D8%B1%D9%85%D8%B2%D9%BE%D8%A7%D8%B1%DA%86%D9%87-%D8%A7%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078221_shrinkora.webp",
+    "local_image": "assets/products/1769-گیره-موی-گل-رز-قرمزپارچه-ای.webp"
+  },
+  {
+    "id": 1765,
+    "name": "گیره موی گل‌دار پارچه‌ای",
+    "category": "اکسسوری",
+    "slug": "accessories",
+    "product_url": "https://myvestashop.ir/product/%DA%AF%DB%8C%D8%B1%D9%87-%D9%85%D9%88%DB%8C-%DA%AF%D9%84-%D8%AF%D8%A7%D8%B1-%D9%BE%D8%A7%D8%B1%DA%86%D9%87-%D8%A7%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078217_shrinkora.webp",
+    "local_image": "assets/products/1765-گیره-موی-گل-دار-پارچه-ای.webp"
+  },
+  {
     "id": 1530,
     "name": "کش مو پشمالو فانتزی عروسکی",
     "category": "اکسسوری",
@@ -106,6 +133,42 @@
     "product_url": "https://myvestashop.ir/product/%DA%86%D9%87%D9%84%DA%AF%DB%8C%D8%B3/",
     "image_url": "https://myvestashop.ir/wp-content/uploads/2026/11/chahalgis.jpg",
     "local_image": "assets/products/627-چهل-گیس.jpg"
+  },
+  {
+    "id": 1752,
+    "name": "جوراب اسپرت مچی طرح نایک",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA-%D9%85%DA%86%DB%8C-%D8%B7%D8%B1%D8%AD-%D9%86%D8%A7%DB%8C%DA%A9/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078082_shrinkora.webp",
+    "local_image": "assets/products/1752-جوراب-اسپرت-مچی-طرح-نایک.webp"
+  },
+  {
+    "id": 1743,
+    "name": "جوراب مچی زنانه کبریتی مچ قلب جردن",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%85%DA%86%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%DA%A9%D8%A8%D8%B1%DB%8C%D8%AA%DB%8C-%D9%85%DA%86-%D9%82%D9%84%D8%A8-%D8%AC%D8%B1%D8%AF%D9%86/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078086_shrinkora.webp",
+    "local_image": "assets/products/1743-جوراب-مچی-زنانه-کبریتی-مچ-قلب-جردن.webp"
+  },
+  {
+    "id": 1741,
+    "name": "جوراب نیم‌ساق مردانه مشکی بوراک",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D9%86%DB%8C%D9%85-%D8%B3%D8%A7%D9%82-%D9%85%D8%B1%D8%AF%D8%A7%D9%86%D9%87-%D9%85%D8%B4%DA%A9%DB%8C-%D8%A8%D9%88%D8%B1%D8%A7%DA%A9/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078107_shrinkora.webp",
+    "local_image": "assets/products/1741-جوراب-نیم-ساق-مردانه-مشکی-بوراک.webp"
+  },
+  {
+    "id": 1733,
+    "name": "جوراب ساق‌بلند مردانه ماهور",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B3%D8%A7%D9%82-%D8%A8%D9%84%D9%86%D8%AF-%D9%85%D8%B1%D8%AF%D8%A7%D9%86%D9%87-%D9%85%D8%A7%D9%87%D9%88%D8%B1/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078108_shrinkora.webp",
+    "local_image": "assets/products/1733-جوراب-ساق-بلند-مردانه-ماهور.webp"
   },
   {
     "id": 1677,
