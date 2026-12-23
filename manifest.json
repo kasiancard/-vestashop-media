@@ -999,6 +999,33 @@
     "local_image": "assets/products/629-جوراب-اسپرت-بچگانه-کف-کش-۴-تا-۱۰-سال.jpg"
   },
   {
+    "id": 1869,
+    "name": "پد آرایشی مدل قلبی",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D9%BE%D8%AF-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D9%85%D8%AF%D9%84-%D9%82%D9%84%D8%A8%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000077942_shrinkora.webp",
+    "local_image": "assets/products/1869-پد-آرایشی-مدل-قلبی.webp"
+  },
+  {
+    "id": 1860,
+    "name": "مداد ابرو ویولت Violet",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D9%85%D8%AF%D8%A7%D8%AF-%D8%A7%D8%A8%D8%B1%D9%88-%D9%88%DB%8C%D9%88%D9%84%D8%AA-violet/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078823_shrinkora.webp",
+    "local_image": "assets/products/1860-مداد-ابرو-ویولت-Violet.webp"
+  },
+  {
+    "id": 1858,
+    "name": "مداد چشم مشکی مارک بارین",
+    "category": "لوازم آرایشی و بهداشتی",
+    "slug": "beauty-products",
+    "product_url": "https://myvestashop.ir/product/%D9%85%D8%AF%D8%A7%D8%AF-%DA%86%D8%B4%D9%85-%D9%85%D8%B4%DA%A9%DB%8C-%D9%85%D8%A7%D8%B1%DA%A9-%D8%A8%D8%A7%D8%B1%DB%8C%D9%86/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000078829_shrinkora.webp",
+    "local_image": "assets/products/1858-مداد-چشم-مشکی-مارک-بارین.webp"
+  },
+  {
     "id": 1813,
     "name": "مداد دوکاره لب و چشم بارین (BARIN Lip + Eye Pencil)",
     "category": "لوازم آرایشی و بهداشتی",
