@@ -135,6 +135,24 @@
     "local_image": "assets/products/627-چهل-گیس.jpg"
   },
   {
+    "id": 2002,
+    "name": "جوراب ساق‌بلند مردانه ROMAN مشکی",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%AC%D9%88%D8%B1%D8%A7%D8%A8-%D8%B3%D8%A7%D9%82-%D8%A8%D9%84%D9%86%D8%AF-%D9%85%D8%B1%D8%AF%D8%A7%D9%86%D9%87-roman-%D9%85%D8%B4%DA%A9%DB%8C/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000080467_shrinkora.webp",
+    "local_image": "assets/products/2002-جوراب-ساق-بلند-مردانه-ROMAN-مشکی.webp"
+  },
+  {
+    "id": 1999,
+    "name": "جوراب ساق‌بلند مردانه مشکی طرح FENDI",
+    "category": "جوراب",
+    "slug": "socks",
+    "product_url": "https://myvestashop.ir/product/%D8%A8%D8%AF%D9%88%D9%86-%D8%B9%D9%86%D9%88%D8%A7%D9%86/",
+    "image_url": "https://myvestashop.ir/wp-content/uploads/2026/12/1000080466_shrinkora.webp",
+    "local_image": "assets/products/1999-جوراب-ساق-بلند-مردانه-مشکی-طرح-FENDI.webp"
+  },
+  {
     "id": 1987,
     "name": "جوراب ساق‌بلند مردانه مشکی طرح polo",
     "category": "جوراب",
